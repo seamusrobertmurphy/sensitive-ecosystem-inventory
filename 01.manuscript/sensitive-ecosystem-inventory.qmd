@@ -1,6 +1,6 @@
 ---
-title: "Sensitive ecosystem inventory"
-subtitle: ""
+title: "Sensitive ecosystem loss in the Comox Valley since 2012"
+subtitle: "A third disturbance assessment of the Sensitive Ecosystems Inventory"
 author:
     - name: Murphy, S
       url: https://scholar.google.com/citations?hl=en&user=jDGq9I4AAAAJ
@@ -48,7 +48,7 @@ citeproc: true
 editor: visual
 bibliography: ../04.references/references.bib
 csl: ../04.references/springer-basic-author-date.csl
-keywords: []
+keywords: ["sensitive ecosystems inventory", "ecosystem loss", "disturbance assessment", "change detection", "area estimation", "accuracy assessment", "land change", "forest loss", "forest change", "habitat loss", "land cover change", "land conversion", "Coastal Douglas-fir", "Vancouver Island", "British Columbia", "Canada", "protected areas"]
 ---
 
 ```{r}
@@ -80,12 +80,297 @@ build_once <- function(path, code) {
 
 # Introduction
 
+Across 16 regional ecosystems of British Columbia, coastal Douglas-fir was one of three that had undergone more than 50 per cent land-use conversion [@shackelford2018threats]. The Nanaimo Area Lowland ecosection, the coastal lowland of eastern Vancouver Island and the adjacent Gulf Islands, had a mild climate and long growing season that supported many rare plants, animals and plant communities [@juniper2014comox]. @juniper2014comox described it as "one of two areas in British Columbia where the greatest loss of natural systems has occurred, due to extreme development pressures" (p. 10). In 1993 the provincial and federal governments mapped the lowland in the Sensitive Ecosystems Inventory (SEI). From air photos of 1984 to 1992 it recorded every patch larger than 0.2 hectares of seven rare and threatened ecosystem types, among them wetland, riparian and older forest more than 100 years old [@juniper2014comox]. It also mapped two types modified by human use but important to biodiversity and wildlife, older second-growth forest 60 to 100 years old and seasonally flooded agricultural field. Sensitive ecosystems in a relatively natural state then occupied less than 8 per cent of the project area [@juniper2014comox].
+
+About ten years later, Axys Environmental Consulting reassessed the polygons on air photos taken in 2002 and developed methods to identify and quantify human disturbance [@juniper2014comox]. The Comox Valley Conservation Strategy Community Partnership then initiated a second assessment, which followed those methods on colour air photos flown in August 2007 and 2012. It was "the first time that an SEI has been evaluated for disturbance a second time" [@juniper2014comox, p. 12]. Of the 12,596.7 hectares of sensitive ecosystems mapped in the lowland Comox Valley, 18.2 per cent was lost between 1992 and 2002, and 14.2 per cent of the remainder between 2002 and 2012 [@juniper2014comox, Table 8]. By 2012, 11 per cent of the rare and threatened ecosystems had been lost, against 47 per cent of the two modified types, "mainly due to logging and clearing of forests 60 to 100 years old" [@juniper2014comox, p. 4]. Protected land made up 3.6 per cent of the lowland Comox Valley and included 6.8 per cent of the intact sensitive ecosystem area [@juniper2014comox, p. 6, Table 12].
+
+The 2014 report noted that "Project resources did not allow for independent quality assurance" and proposed a check of "a random sample of modified SEI polygons to verify that spatial edits were made correctly" [@juniper2014comox, p. 55]. Maps of forest change made from Landsat imagery, among them the annual tree-cover loss of the Global Forest Change map [@hansen2013high], covered the years after the 2012 photos, and their accuracy varied between regions. In part of Slovakia between 2016 and 2022, three interpreters checked the Global Forest Change map against Sentinel-2 imagery [@druga2026accuracy]. The map detected 95 per cent of tree-cover loss, its producer's accuracy, and 78 per cent of the loss it mapped was confirmed, its user's accuracy [@druga2026accuracy]. In Tuscany, Italy, in 2016, the same map missed 39 per cent of forest disturbance, its omission error, and 69 per cent of the disturbance it mapped was false, its commission error [@francini2021three]. In temperate forest where harvest was the main disturbance, its producer's accuracy ranged from 30.1 to 76.8 per cent a year between 2001 and 2017, against 78.3 to 92.5 per cent for a locally calibrated Landsat map [@shimizu2020accuracy]. In two regions of Ireland between 2000 and 2012, where forest loss was rare, photo interpretation alone omitted 68.9 per cent of deforestation [@devaney2015contemporary]. Official records such as felling licences omitted 66.7 per cent, against 20 per cent for a map that combined several sources [@devaney2015contemporary].
+
+Because of such errors, "sample-based area estimates of land cover and land change have increased in importance and use" [@olofsson2020mitigating]. In that approach a map divided the area into strata from which a reference sample was drawn [@olofsson2020mitigating]. Loss the map omitted added most uncertainty "where the area of intact forest is large relative to the area of forest change" [@olofsson2020mitigating]. In Guyana, @pickering2019quantifying found that every stratified sample design estimated the area of forest loss with a smaller standard error than simple random sampling, and that "sample-based area estimation can be considerably less expensive than wall-to-wall mapping".
+
+Across the conterminous United States between 2003 and 2011, a classifier trained on high-resolution imagery attributed each patch of Global Forest Change loss to a cause [@huo2019object]. Of the 172,686 square kilometres lost, 83.75 per cent was attributed to stem removal, the cutting of trees, 10.92 per cent to fire and 5.33 per cent to stress [@huo2019object]. The 2014 assessment grouped every disturbance as cleared or logged, or developed, and noted, as Axys had, that combining cleared and logged land "may overemphasize the impact of industry based logging" [@juniper2014comox, p. 16]. It did not attribute fragmentation and reduction to a cause, because "disturbance type has not been recorded consistently for fragmented and/or reduced ecosystems throughout the assessment period" [@juniper2014comox, p. 42], and it recommended "a more in depth categorization of disturbance types" [@juniper2014comox, p. 56].
+
+Worldwide between 2001 and 2018, forests in protected areas lost tree cover at lower rates than unprotected forests, but the trend over time in protected areas was "markedly similar to that of all forest loss globally" [@wade2020what]. In six mountain and plateau ecosections of British Columbia between 2000 and 2021, where the pattern of forest loss was consistent with wildfire and bark beetle outbreaks, "Parks and protected areas had relatively little influence on change in connectivity of riparian forest habitat" [@li2025influence, p. 13]. Loss in the lowland Comox Valley, by contrast, was recorded as logging, clearing and development [@juniper2014comox].
+
+No Sensitive Ecosystems Inventory had been assessed for disturbance a third time, or with satellite maps of forest change checked against a reference sample. This study made the third disturbance assessment of the Comox Valley inventory, for the polygons that remained in 2012. National and global maps of forest change located likely loss, and a random sample of points interpreted on recent orthophotos gave the area lost with its 95 per cent confidence interval. The objectives were to (1) estimate the area of the 2012 sensitive ecosystems lost, fragmented or reduced after 2012, by ecosystem type, (2) compare that rate of loss with the rates of 1992 to 2002 and 2002 to 2012, and (3) divide the loss between logging or clearing and development, and between protected and unprotected land.
+
 # Methods
+
+## Study area
+
+The study area was the Comox Valley Conservation Strategy project area on the east coast of Vancouver Island, from Deep Bay in the south to the Oyster River in the north [@juniper2014comox]. It extended west from a 350 metre coastal buffer that included the foreshore ecosystems to the height of land in the Vancouver Island and Beaufort ranges [@juniper2014comox].
+
+```{r}
+#| label: study-area
+# Comox Valley Sensitive Ecosystems Inventory, Version 3, project area boundary (Juniper Environmental Services 2014), EcoCat report 54324
+# https://a100.gov.bc.ca/pub/acat/documents/r54324/CV_SEI_Version3_ProjectArea_1526409563042_6408034929.zip
+build_once("../03.outputs/tables/study_area.csv", sf::read_sf("/vsizip/../02.inputs/sei-comox-2014/CV_SEI_Version3_ProjectArea.zip") |>
+  sf::st_drop_geometry() |>
+  # The file names its two land parts the wrong way round; their areas match Table 1 of the report.
+  dplyr::transmute(part = dplyr::case_match(NAME, "RCS Area_LIM" ~ "Nanaimo Area Lowland", "RCS Area_NAL" ~ "Leeward Island Mountain", "Coastline 350m" ~ "Foreshore"), ha = round(HECTARES)) |>
+  readr::write_csv("../03.outputs/tables/study_area.csv"))
+area <- tibble::deframe(tbl("study_area.csv"))
+```
+
+Of its `r prettyNum(sum(area), big.mark = ",")` hectares, the inventory covered the `r prettyNum(area["Nanaimo Area Lowland"], big.mark = ",")` hectares of the Nanaimo Area Lowland ecosection and the `r prettyNum(area["Foreshore"], big.mark = ",")` hectare foreshore buffer. It did not cover the `r prettyNum(area["Leeward Island Mountain"], big.mark = ",")` hectares of the Leeward Island Mountain ecosection, for which no sensitive ecosystem information was publicly available [@juniper2014comox].
+
+## Literature review
+
+```{r}
+#| label: review-terms
+#| echo: true
+if (!file.exists("../04.references/review/search-terms.csv")) {
+  front <- rmarkdown::yaml_front_matter(knitr::current_input())
+  small <- c("a", "an", "and", "as", "at", "by", "do", "does", "for", "from", "how", "in", "into", "is", "its", "of", "on", "or", "the", "to", "under", "using", "versus", "what", "why", "with")
+  phrases <- \(x) x |>
+    stringr::str_to_lower() |>
+    stringr::str_remove_all("[*_]") |>
+    stringr::str_replace_all("[^[:alnum:][:space:]-]", " | ") |>
+    stringr::str_replace_all(paste0("\\b(", paste(small, collapse = "|"), ")\\b"), " | ") |>
+    stringr::str_split_1("\\|") |>
+    stringr::str_squish() |>
+    purrr::keep(\(p) nchar(p) > 2)
+  dir.create("../04.references/review", recursive = TRUE, showWarnings = FALSE)
+  dplyr::bind_rows(
+    tibble::tibble(term = stringr::str_squish(stringr::str_to_lower(unlist(stringr::str_split(unlist(front$keywords), "[;,]")))), source = "keywords"),
+    tibble::tibble(term = phrases(front$title), source = "title"),
+    tibble::tibble(term = phrases(front$subtitle %||% ""), source = "subtitle")
+  ) |>
+    dplyr::distinct(term, .keep_all = TRUE) |>
+    dplyr::mutate(question = NA, concept = NA) |>
+    readr::write_csv("../04.references/review/search-terms.csv", na = "")
+}
+```
+
+```{r}
+#| label: review-queries
+#| echo: true
+front <- rmarkdown::yaml_front_matter(knitr::current_input())
+declared <- paste(front$title, front$subtitle, paste(unlist(front$keywords), collapse = " ")) |>
+  stringr::str_remove_all("[*_]") |>
+  stringr::str_to_lower()
+term_regex <- \(x) if (stringr::str_ends(x, "\\*")) paste0("\\b", stringr::str_escape(stringr::str_remove(x, "\\*$"))) else paste0("\\b", stringr::str_escape(x), "\\b")
+terms <- readr::read_csv("../04.references/review/search-terms.csv", col_types = readr::cols(.default = "c")) |>
+  dplyr::filter(!is.na(question), !is.na(concept)) |>
+  dplyr::mutate(term = stringr::str_to_lower(term)) |>
+  tidyr::separate_longer_delim(question, " ")
+stray <- terms$term[!purrr::map_lgl(terms$term, \(x) stringr::str_detect(declared, term_regex(x)))]
+if (nrow(terms) == 0) stop("No search terms selected in 04.references/review/search-terms.csv")
+if (length(stray) > 0) stop("Not in the title, subtitle or keywords: ", paste(unique(stray), collapse = ", "))
+queries <- terms |>
+  dplyr::summarise(.by = c(question, concept), group = paste(term, collapse = "|")) |>
+  dplyr::summarise(.by = question, route = paste(c(dplyr::first(question), concept), collapse = "-"), concepts = paste(group, collapse = " AND "))
+```
+
+```{r}
+#| label: review-store
+#| echo: true
+if (!file.exists("../02.inputs/derived/review-store-hits.csv")) {
+  # library-science manifest, https://github.com/seamusrobertmurphy/library-science/blob/main/library/manifest.csv
+  manifest <- readr::read_csv("../../library-science/library/manifest.csv", show_col_types = FALSE)
+  # library-science source notes, https://github.com/seamusrobertmurphy/library-science/tree/main/sources
+  notes <- tibble::tibble(path = list.files("../../library-science/sources", "\\.md$", full.names = TRUE)) |>
+    dplyr::mutate(key = tools::file_path_sans_ext(basename(path)), note = purrr::map_chr(path, \(p) paste(readLines(p, warn = FALSE), collapse = " ")))
+  store <- manifest |>
+    dplyr::filter(status %in% c("verified", "filed", "unverified"), !is.na(title) | !is.na(key)) |>
+    dplyr::left_join(dplyr::select(notes, key, note), by = "key") |>
+    dplyr::mutate(text = stringr::str_to_lower(paste(title, note)))
+  hits <- queries |>
+    purrr::pmap(\(question, route, concepts) {
+      groups <- stringr::str_split_1(concepts, " AND ")
+      term <- \(x) if (stringr::str_ends(x, "\\*")) paste0(stringr::str_remove(x, "\\*$"), "\\w*") else paste0(x, "\\b")
+      patterns <- purrr::map_chr(groups, \(g) paste0("\\b(", paste(purrr::map_chr(stringr::str_split_1(g, "\\|"), term), collapse = "|"), ")"))
+      keep <- purrr::map(patterns, \(r) stringr::str_detect(store$text, r)) |> purrr::reduce(`&`)
+      store[keep, ] |> dplyr::transmute(question, route = paste0("store-", route), key, doi, title, year, venue = container, source_note = dplyr::if_else(has_source_note == "yes", key, NA))
+    }) |>
+    purrr::list_rbind()
+  readr::write_csv(hits, "../02.inputs/derived/review-store-hits.csv")
+  queries |>
+    dplyr::transmute(strand = "library-science", route = paste0("store-", route), query = concepts, date = as.character(Sys.Date())) |>
+    dplyr::left_join(dplyr::count(hits, route, name = "retrieved"), by = "route") |>
+    dplyr::mutate(retrieved = tidyr::replace_na(retrieved, 0L), reported_total = retrieved, cap = NA, capped = FALSE, error = NA) |>
+    readr::write_csv("../02.inputs/derived/review-search-log.csv")
+}
+```
+
+```{r}
+#| label: review-semantic-scholar
+#| echo: true
+if (!file.exists("../02.inputs/derived/review-s2-hits.csv")) {
+  search_s2 <- function(question, route, concepts, cap = 3000) {
+    query <- stringr::str_split_1(concepts, " AND ") |>
+      purrr::map_chr(\(g) paste0("(", paste(purrr::map_chr(stringr::str_split_1(g, "\\|"), \(x) if (grepl(" ", x)) paste0('"', x, '"') else x), collapse = " | "), ")")) |>
+      paste(collapse = " + ")
+    papers <- list(); token <- NULL; total <- NA
+    repeat {
+      # Semantic Scholar Academic Graph bulk search, https://api.semanticscholar.org/api-docs/graph#tag/Paper-Data/operation/get_graph_paper_bulk_search
+      body <- httr2::request("https://api.semanticscholar.org/graph/v1/paper/search/bulk") |>
+        httr2::req_url_query(query = query, fields = "title,year,venue,externalIds,citationCount,publicationTypes", token = token) |>
+        httr2::req_retry(max_tries = 6) |>
+        httr2::req_perform() |>
+        httr2::resp_body_json()
+      total <- body$total; token <- body$token
+      papers <- c(papers, body$data)
+      if (is.null(token) || length(papers) >= cap) break
+    }
+    works <- papers |>
+      purrr::map(\(w) tibble::tibble(doi = w$externalIds$DOI %||% NA_character_, title = w$title %||% NA_character_, year = w$year %||% NA_integer_, venue = w$venue %||% NA_character_, type = paste(unlist(w$publicationTypes), collapse = " "), citations = w$citationCount %||% NA_integer_)) |>
+      purrr::list_rbind()
+    list(hits = dplyr::mutate(works, question, route = paste0("s2-", route), .before = 1),
+         log = tibble::tibble(strand = "semantic-scholar", route = paste0("s2-", route), query, date = as.character(Sys.Date()), retrieved = nrow(works), reported_total = total, cap, capped = total > cap, error = NA))
+  }
+  runs <- purrr::pmap(queries, search_s2)
+  readr::write_csv(purrr::map(runs, "hits") |> purrr::list_rbind(), "../02.inputs/derived/review-s2-hits.csv")
+  readr::read_csv("../02.inputs/derived/review-search-log.csv", col_types = readr::cols(.default = "c")) |>
+    dplyr::bind_rows(purrr::map(runs, "log") |> purrr::list_rbind() |> dplyr::mutate(dplyr::across(dplyr::everything(), as.character))) |>
+    readr::write_csv("../02.inputs/derived/review-search-log.csv")
+}
+```
+
+```{r}
+#| label: review-records
+#| echo: true
+if (!file.exists("../02.inputs/derived/review-records.csv")) {
+  dplyr::bind_rows(
+    readr::read_csv("../02.inputs/derived/review-store-hits.csv", col_types = readr::cols(.default = "c")),
+    readr::read_csv("../02.inputs/derived/review-s2-hits.csv", col_types = readr::cols(.default = "c"))
+  ) |>
+    dplyr::mutate(id = dplyr::coalesce(stringr::str_to_lower(doi), stringr::str_squish(stringr::str_to_lower(stringr::str_replace_all(title, "[^[:alnum:] ]", " "))))) |>
+    dplyr::summarise(.by = id, doi = dplyr::first(stats::na.omit(doi)), title = dplyr::first(title), year = dplyr::first(stats::na.omit(year)), venue = dplyr::first(stats::na.omit(venue)), questions = paste(sort(unique(question)), collapse = " "), routes = paste(sort(unique(route)), collapse = " "), duplicates_merged = dplyr::n(), key = dplyr::first(stats::na.omit(key)), source_note = dplyr::first(stats::na.omit(source_note))) |>
+    dplyr::mutate(decision = NA, reason = NA, full_text = NA) |>
+    readr::write_csv("../02.inputs/derived/review-records.csv", na = "")
+}
+```
+
+```{r}
+#| label: review-abstracts
+#| echo: true
+if (!file.exists("../02.inputs/derived/review-abstracts.csv")) {
+  records <- readr::read_csv("../02.inputs/derived/review-records.csv", col_types = readr::cols(.default = "c"))
+  plain <- \(x) if (is.null(x)) NA_character_ else stringr::str_squish(stringr::str_remove_all(x, "<[^>]+>"))
+  get_json <- function(req) {
+    resp <- req |> httr2::req_throttle(capacity = 1, fill_time_s = 1) |> httr2::req_retry(max_tries = 6) |> httr2::req_error(is_error = \(r) FALSE) |> httr2::req_perform()
+    if (httr2::resp_status(resp) == 200) httr2::resp_body_json(resp) else NULL
+  }
+  with_doi <- dplyr::filter(records, !is.na(doi))
+  # Semantic Scholar Academic Graph paper batch, https://api.semanticscholar.org/api-docs/graph#tag/Paper-Data/operation/post_graph_get_papers
+  batch <- httr2::request("https://api.semanticscholar.org/graph/v1/paper/batch") |>
+    httr2::req_url_query(fields = "abstract") |>
+    httr2::req_body_json(list(ids = as.list(paste0("DOI:", with_doi$doi)))) |>
+    get_json()
+  found <- tibble::tibble(id = with_doi$id, abstract = purrr::map_chr(batch, \(p) plain(p$abstract)), abstract_source = "semantic-scholar")
+  fallback <- function(id, doi, title) {
+    # CrossRef REST API works, https://api.crossref.org/swagger-ui/index.html
+    cr <- if (!is.na(doi)) get_json(httr2::request(paste0("https://api.crossref.org/works/", utils::URLencode(doi))))
+    if (!is.null(purrr::pluck(cr, "message", "abstract"))) return(tibble::tibble(id, abstract = plain(cr$message$abstract), abstract_source = "crossref"))
+    # Semantic Scholar Academic Graph title match, https://api.semanticscholar.org/api-docs/graph#tag/Paper-Data/operation/get_graph_paper_title_search
+    match <- get_json(httr2::request("https://api.semanticscholar.org/graph/v1/paper/search/match") |> httr2::req_url_query(query = title, fields = "abstract"))
+    abstract <- plain(purrr::pluck(match, "data", 1, "abstract"))
+    tibble::tibble(id, abstract, abstract_source = if (is.na(abstract)) NA_character_ else "semantic-scholar")
+  }
+  missing <- records |> dplyr::left_join(found, by = "id") |> dplyr::filter(is.na(abstract))
+  dplyr::bind_rows(dplyr::filter(found, !is.na(abstract)), purrr::pmap(dplyr::select(missing, id, doi, title), fallback) |> purrr::list_rbind()) |>
+    readr::write_csv("../02.inputs/derived/review-abstracts.csv", na = "")
+}
+```
+
+```{r}
+#| label: review-chase
+#| echo: true
+central <- c()
+if (length(central) > 0 && !file.exists("../02.inputs/derived/review-chase-hits.csv")) {
+  chase <- function(seed_doi, direction) {
+    # Semantic Scholar Academic Graph references and citations, https://api.semanticscholar.org/api-docs/graph#tag/Paper-Data
+    resp <- httr2::request(paste0("https://api.semanticscholar.org/graph/v1/paper/DOI:", seed_doi, "/", direction)) |>
+      httr2::req_url_query(fields = "title,year,venue,externalIds", limit = 1000) |>
+      httr2::req_retry(max_tries = 6) |>
+      httr2::req_error(is_error = \(r) FALSE) |>
+      httr2::req_perform()
+    if (httr2::resp_status(resp) != 200) return(tibble::tibble(seed = seed_doi, route = paste0("chase-", direction), error = httr2::resp_status_desc(resp)))
+    key <- if (direction == "references") "citedPaper" else "citingPaper"
+    httr2::resp_body_json(resp)$data |>
+      purrr::map(\(w) tibble::tibble(doi = w[[key]]$externalIds$DOI %||% NA_character_, title = w[[key]]$title %||% NA_character_, year = w[[key]]$year %||% NA_integer_, venue = w[[key]]$venue %||% NA_character_)) |>
+      purrr::list_rbind() |>
+      dplyr::mutate(seed = seed_doi, route = paste0("chase-", direction), .before = 1)
+  }
+  tidyr::expand_grid(seed_doi = central, direction = c("references", "citations")) |>
+    purrr::pmap(chase) |>
+    purrr::list_rbind() |>
+    readr::write_csv("../02.inputs/derived/review-chase-hits.csv")
+}
+```
+
+```{r}
+#| label: review-counts
+#| echo: true
+records <- readr::read_csv("../02.inputs/derived/review-records.csv", show_col_types = FALSE)
+search_log <- readr::read_csv("../02.inputs/derived/review-search-log.csv", show_col_types = FALSE)
+review_counts <- tibble::tibble(
+  Stage = c("Records retrieved", "Unique after removing duplicates", "Excluded on title and abstract", "Read in full", "Retained"),
+  Records = c(sum(search_log$retrieved), nrow(records), sum(records$decision == "exclude" & records$full_text != "yes", na.rm = TRUE), sum(records$full_text == "yes", na.rm = TRUE), sum(records$decision == "include", na.rm = TRUE))
+)
+review_reasons <- records |>
+  dplyr::filter(decision == "exclude") |>
+  dplyr::count(reason, name = "Records", sort = TRUE)
+```
+
+The Introduction drew on a literature search set out in a written protocol, with four questions, search terms taken only from this paper's title, subtitle and keywords, and fixed criteria for inclusion. The questions concerned (1) how the area of ecosystem loss had been estimated from satellite change maps and a reference sample, (2) the rates of loss reported on Vancouver Island and in the Coastal Douglas-fir zone, (3) the shares of loss attributed to forest harvest and development and whether protection reduced loss, and (4) any reassessment of a Sensitive Ecosystems Inventory a third time or with satellite change maps. On `r trimws(format(max(as.Date(search_log$date)), "%e %B %Y"))` the terms were searched in an author-curated library of verified papers and in Semantic Scholar. Of the `r review_counts$Records[2]` unique records among the `r review_counts$Records[1]` retrieved, `r review_counts$Records[3]` were excluded on title and abstract, `r review_counts$Records[5]` were retained and `r sum(records$decision == "undecided", na.rm = TRUE)` awaited the full text.
+
+## 2012 baseline
+
+```{r}
+#| label: sei-2012
+# Comox Valley Sensitive Ecosystems Inventory, Version 3 (Juniper Environmental Services 2014), EcoCat report 54324
+# https://a100.gov.bc.ca/pub/acat/documents/r54324/CV_SEI_Version3_1526409500252_6408034929.zip
+sei <- sf::read_sf("/vsizip/../02.inputs/sei-comox-2014/CV_SEI_Version3.zip/CV_SEI_Version3.shp") |>
+  dplyr::mutate(condition = dplyr::case_when(grepl("D", ACCUM_MODT) ~ "Lost", grepl("F", ACCUM_MODT) ~ "Fragmented", grepl("R", ACCUM_MODT) ~ "Reduced", .default = "Intact"))
+
+build_once("../03.outputs/tables/T1_sei_2012.csv", sei |>
+  sf::st_drop_geometry() |>
+  dplyr::filter(condition != "Lost") |>
+  dplyr::summarise(polygons = dplyr::n(), ha = round(sum(HECTARES), 3), .by = c(CODE2, condition)) |>
+  tidyr::pivot_wider(names_from = condition, values_from = c(polygons, ha), values_fill = 0) |>
+  readr::write_csv("../03.outputs/tables/T1_sei_2012.csv"))
+
+build_once("../03.outputs/tables/sei_2012_condition.csv", sei |>
+  sf::st_drop_geometry() |>
+  dplyr::summarise(polygons = dplyr::n(), ha = round(sum(HECTARES), 3), .by = condition) |>
+  readr::write_csv("../03.outputs/tables/sei_2012_condition.csv"))
+cond <- tbl("sei_2012_condition.csv") |> dplyr::mutate(kept = condition != "Lost")
+```
+
+The baseline was Version 3 of the Comox Valley inventory, whose `r prettyNum(sum(cond$polygons), big.mark = ",")` polygons had been assessed for disturbance on 1:10,000 colour air photos flown in August 2007 and 2012 [@juniper2014comox]. The 2007 photos were used for three map sheets that lacked 2012 cover. Each polygon's accumulated modification code combined its 2002 and 2012 assessments, and the polygon took the first of the following conditions that applied, as in Table 9 of @juniper2014comox.
+
+1. Lost, deleted in either assessment as no longer viable.
+2. Fragmented, recorded as fragmented in either assessment, with disturbance too small to digitise covering less than 25 per cent of the polygon.
+3. Reduced, recorded as reduced in either assessment, with part of the polygon removed by adjacent disturbance and more than 0.2 hectares remaining.
+4. Intact, with no disturbance observable at 1:10,000.
+
+This coding gave `r prettyNum(round(cond$ha[cond$condition == "Lost"], 1), big.mark = ",")` hectares lost by 2012, against 3,758.2 hectares in Table 10 of @juniper2014comox, which excluded one polygon of `r round(cond$ha[cond$condition == "Lost"] - 3758.2, 1)` hectares whose primary ecosystem had been reinterpreted. The population for this assessment was the `r prettyNum(sum(cond$polygons[cond$kept]), big.mark = ",")` polygons not lost by 2012, which covered `r prettyNum(round(sum(cond$ha[cond$kept]), 1), big.mark = ",")` hectares of the Nanaimo Area Lowland, all in the very dry maritime subzone of the Coastal Western Hemlock zone (@tbl-baseline).
+
+```{r}
+#| label: tbl-baseline
+#| tbl-cap: "Polygons and area (ha) of the Comox Valley sensitive ecosystems not lost by 2012, by ecosystem type and condition in 2012."
+types <- c(CB = "Coastal bluff", HT = "Terrestrial herbaceous", OF = "Older forest", RI = "Riparian", SV = "Sparsely vegetated", WN = "Wetland", WD = "Woodland", FS = "Seasonally flooded agricultural field", SG = "Older second-growth forest")
+tbl("T1_sei_2012.csv") |>
+  dplyr::transmute(`Ecosystem type` = factor(types[CODE2], levels = types), Polygons = polygons_Intact + polygons_Fragmented + polygons_Reduced, Intact = ha_Intact, Fragmented = ha_Fragmented, Reduced = ha_Reduced, Total = Intact + Fragmented + Reduced) |>
+  dplyr::arrange(`Ecosystem type`) |>
+  dplyr::mutate(`Ecosystem type` = as.character(`Ecosystem type`)) |>
+  (\(x) dplyr::bind_rows(x, dplyr::summarise(x, `Ecosystem type` = "Total", dplyr::across(Polygons:Total, sum))))() |>
+  flextable::flextable() |>
+  flextable::colformat_double(j = 3:6, digits = 1, big.mark = ",") |>
+  flextable::colformat_int(j = 2, big.mark = ",") |>
+  flextable::align(j = 2:6, align = "right", part = "all") |>
+  flextable::bold(i = ~ `Ecosystem type` == "Total") |>
+  flextable::set_table_properties(layout = "autofit", width = 1)
+```
 
 # Results
 
 # Discussion
 
 # Data availability {.unnumbered}
+
+Version 3 of the Comox Valley Sensitive Ecosystems Inventory, with its project area boundary and data dictionary, is available from the British Columbia Ecological Reports Catalogue as report 54324, under the Open Government Licence British Columbia.
 
 # References {.unnumbered}

@@ -1,0 +1,9 @@
+strand,route,query,date,retrieved,reported_total,cap,capped,error
+library-science,store-q4-sei,sensitive ecosystems inventory,2026-09-28,0,0,NA,FALSE,NA
+library-science,store-q1-loss-method,ecosystem loss|disturbance assessment AND change detection|area estimation,2026-09-28,0,0,NA,FALSE,NA
+library-science,store-q2-loss-place,ecosystem loss|disturbance assessment AND coastal douglas-fir|vancouver island,2026-09-28,0,0,NA,FALSE,NA
+library-science,store-q3-loss-protection,ecosystem loss|disturbance assessment AND protected areas,2026-09-28,0,0,NA,FALSE,NA
+semantic-scholar,s2-q4-sei,"(""sensitive ecosystems inventory"")",2026-09-28,6,6,3000,FALSE,NA
+semantic-scholar,s2-q1-loss-method,"(""ecosystem loss"" | ""disturbance assessment"") + (""change detection"" | ""area estimation"")",2026-09-28,3,3,3000,FALSE,NA
+semantic-scholar,s2-q2-loss-place,"(""ecosystem loss"" | ""disturbance assessment"") + (""coastal douglas-fir"" | ""vancouver island"")",2026-09-28,0,0,3000,FALSE,NA
+semantic-scholar,s2-q3-loss-protection,"(""ecosystem loss"" | ""disturbance assessment"") + (""protected areas"")",2026-09-28,20,20,3000,FALSE,NA

@@ -47,3 +47,5 @@ with this file. The queries are built from that selection by the `review-queries
 `01.manuscript/sensitive-ecosystem-inventory.qmd`.
 
 ## Deviations
+
+1. On 2026-10-21 the search terms were replaced, as approved by Seamus that day, because the first run on 2026-09-28 returned 29 records and none of them reported a method for question 1 or a loss rate for question 2, since those papers did not use the phrase "ecosystem loss". Question 1 then searched "land change", "forest loss", "forest change" or "habitat loss" with "area estimation" or "accuracy assessment". Question 2 searched "Vancouver Island" or "Coastal Douglas-fir" with "habitat loss", "forest loss", "land cover change", "land conversion" or "ecosystem loss". Question 3 searched "protected areas" with "forest loss" or "habitat loss" and with "British Columbia" or "Canada". Question 4 was unchanged, and "disturbance assessment" and "change detection" were no longer searched. The first run's four output files were moved to `02.inputs/derived/archive/2026-09-28/`.

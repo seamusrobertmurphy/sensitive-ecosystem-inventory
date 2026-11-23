@@ -1,0 +1,9 @@
+strand,route,query,date,retrieved,reported_total,cap,capped,error
+library-science,store-q4-sei,sensitive ecosystems inventory,2026-10-21,0,0,NA,FALSE,NA
+library-science,store-q2-loss-place,ecosystem loss|forest loss|habitat loss|land cover change|land conversion AND coastal douglas-fir|vancouver island,2026-10-21,0,0,NA,FALSE,NA
+library-science,store-q1-loss-method,land change|forest loss|forest change|habitat loss AND area estimation|accuracy assessment,2026-10-21,0,0,NA,FALSE,NA
+library-science,store-q3-loss-protection-place,forest loss|habitat loss AND protected areas AND british columbia|canada,2026-10-21,0,0,NA,FALSE,NA
+semantic-scholar,s2-q4-sei,"(""sensitive ecosystems inventory"")",2026-10-21,6,6,3000,FALSE,NA
+semantic-scholar,s2-q2-loss-place,"(""ecosystem loss"" | ""forest loss"" | ""habitat loss"" | ""land cover change"" | ""land conversion"") + (""coastal douglas-fir"" | ""vancouver island"")",2026-10-21,17,17,3000,FALSE,NA
+semantic-scholar,s2-q1-loss-method,"(""land change"" | ""forest loss"" | ""forest change"" | ""habitat loss"") + (""area estimation"" | ""accuracy assessment"")",2026-10-21,150,150,3000,FALSE,NA
+semantic-scholar,s2-q3-loss-protection-place,"(""forest loss"" | ""habitat loss"") + (""protected areas"") + (""british columbia"" | canada)",2026-10-21,28,28,3000,FALSE,NA

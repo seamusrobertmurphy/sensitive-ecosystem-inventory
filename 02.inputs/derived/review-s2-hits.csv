@@ -1,0 +1,202 @@
+question,route,doi,title,year,venue,type,citations
+q4,s2-q4-sei,NA,The Effectiveness of the Sensitive Ecosystems Inventory Outreach Program,2004,,Review,0
+q4,s2-q4-sei,NA,"Sensitive Ecosystems Inventory: Central Okanagan, 2000-2001 Volume 3: Wildlife Habitat Mapping",2003,,,4
+q4,s2-q4-sei,NA,"Audit of Selected Polygons of the Sensitive Ecosystems Inventory of East Vancouver Island and Gulf Islands, 1999 - 2001",2002,,,2
+q4,s2-q4-sei,10.14288/1.0092717,Moving beyond the data : examining the effectiveness of the sensitive ecosystem inventory as a tool for local and regional conservation planning,2006,,,0
+q4,s2-q4-sei,NA,"Sensitive Ecosystems Inventory: Bella Vista - Goose Lake Range, 2002 Volume 3: Wildlife Habitat Mapping",2003,,,0
+q4,s2-q4-sei,NA,CRANBROOK TSA AND DOMINION COAL BLOCK Sensitive Ecosystem Inventory (SEI) Final Report,2008,,,0
+q2,s2-q2-loss-place,NA,Determining Critical Marine Foraging Habitats of the Threatened Marbled Murrelet (Brachyramphus marmoratus) in Pacific Rim National Park Reserve of Canada,2004,,,0
+q2,s2-q2-loss-place,NA,The Biodiversity of Arthropods from Northern Temperate Ancient Coastal Rainforests: Conservation Lessons From the High Canopy,1999,,,11
+q2,s2-q2-loss-place,NA,Centinelan extinctions: Extirpation of northern temperate old-growth rainforest arthropod communities,1996,,,22
+q2,s2-q2-loss-place,NA,"Does Habitat Matter in an Urbanized Landscape? The Birds of the Garry Oak ( Quercus garryana ) Ecosystem of Southeastern Vancouver Island, British Columbia",2002,,,1
+q2,s2-q2-loss-place,10.3389/fmars.2022.857586,"Blue Carbon Storage in a Northern Temperate Estuary Subject to Habitat Loss and Chronic Habitat Disturbance: Cowichan Estuary, British Columbia, Canada",2022,Frontiers in Marine Science,,17
+q2,s2-q2-loss-place,10.1639/0007-2745-124.2.198,Bryophyte communities in Quercus garryana ecosystems on South East Vancouver Island: Preliminary mesohabitat assessment,2021,The Bryologist,,3
+q2,s2-q2-loss-place,10.1111/cobi.13036,Threats to biodiversity from cumulative human impacts in one of North America's last wildlife frontiers,2018,Conservation Biology,JournalArticle,63
+q2,s2-q2-loss-place,10.1002/ece3.71711,"Additional Complexity in Historic and Contemporary Gene Flow Among Hoary, Vancouver Island, and Olympic Marmots Revealed by Microsatellites and Ultraconserved Elements",2025,Ecology and Evolution,JournalArticle,0
+q2,s2-q2-loss-place,10.1650/CONDOR-15-82.1,Patterns of migratory connectivity in Vaux's Swifts at a northern migratory roost: A multi-isotope approach,2015,,,5
+q2,s2-q2-loss-place,10.2495/RBM130251,"Integrating Flood Mitigation, SedimentManagement And Habitat Enhancement OnCoastal Rivers Of British Columbia",2013,,,1
+q2,s2-q2-loss-place,NA,DECLINING NUMBERS OF WESTERN SCREECH-OWL IN THE LOWER MAINLAND OF BRITISH COLUMBIA,2006,,,16
+q2,s2-q2-loss-place,10.1109/lgrs.2020.3022282,Forest Change Detection in Lidar Data Based on Polar Change Vector Analysis,2022,IEEE Geoscience and Remote Sensing Letters,JournalArticle,10
+q2,s2-q2-loss-place,NA,"Recent Publications of the Pacific Northwest Research Station, Third Quarter, 2007",2007,,Review,0
+q2,s2-q2-loss-place,10.1002/MCF2.10024,"Spatial, Temporal, and Biological Characteristics of a Nearshore Coral Reef Fishery in the Northern Mariana Islands",2018,,,9
+q2,s2-q2-loss-place,NA,Tracking Rare Native Vascular Plants in British Columbia,2001,,Review,0
+q2,s2-q2-loss-place,10.1093/condor/duz034,"Breeding origins and migratory connectivity at a northern roost of Vaux's Swift, a declining aerial insectivore",2019,The Condor,,4
+q2,s2-q2-loss-place,10.4039/n05-803,Ancient temperate rain forest research in British Columbia1,2006,Canadian Entomologist,,5
+q1,s2-q1-loss-method,10.1016/j.isprsjprs.2020.02.019,Conterminous United States land cover change patterns 2001–2016 from the 2016 National Land Cover Database,2020,Isprs Journal of Photogrammetry and Remote Sensing,JournalArticle,560
+q1,s2-q1-loss-method,10.33564/ijeast.2025.v09i11.004,AFFORESTATION DEFORESTAION ANALYSIS USING MACHINE LEARNING,2025,International Journal of Engineering Applied Sciences and Technology,JournalArticle,0
+q1,s2-q1-loss-method,10.3390/rs14205175,Building Extraction and Floor Area Estimation at the Village Level in Rural China Via a Comprehensive Method Integrating UAV Photogrammetry and the Novel EDSANet,2022,Remote Sensing,JournalArticle Review,37
+q1,s2-q1-loss-method,10.1007/s12517-021-06487-8,Spatio-temporal simulation of future urban growth trends using an integrated CA-Markov model,2021,Arabian Journal of Geosciences,,50
+q1,s2-q1-loss-method,10.3390/rs15174285,Deep Learning-Based Detection of Urban Forest Cover Change along with Overall Urban Changes Using Very-High-Resolution Satellite Images,2023,Remote Sensing,JournalArticle,27
+q1,s2-q1-loss-method,10.1016/J.RSE.2016.12.026,Thematic accuracy assessment of the 2011 National Land Cover Database (NLCD).,2017,Remote Sensing of Environment,JournalArticle,202
+q1,s2-q1-loss-method,NA,Methodology Courage Kamusoko,2017,,Review,0
+q1,s2-q1-loss-method,10.61440/jghsm.2025.v1.09,"Spatio-Temporal Assessment of Land Use/Land Cover Changes in Onitsha, Anambra State, South-Eastern, Nigeria: A Comparative Study Of 2017 And 2024",2025,Journal of Global Health and Social Medicine,JournalArticle,1
+q1,s2-q1-loss-method,10.1038/s41598-017-01582-x,Forest cover mapping in post-Soviet Central Asia using multi-resolution remote sensing imagery,2017,Scientific Reports,JournalArticle,59
+q1,s2-q1-loss-method,10.1109/GEOINFORMATICS.2010.5567550,Wetland mapping by using multi-band and multitemporal SAR images: A case study of Hong he National Natural Reserve,2010,GEOINFORMATICS,JournalArticle Conference,2
+q1,s2-q1-loss-method,10.1007/s12517-019-4504-z,"An adding/deleting approach to improve land change modeling: a case study in Qeshm Island, Iran",2019,Arabian Journal of Geosciences,,6
+q1,s2-q1-loss-method,10.1109/IGARSS47720.2021.9554353,Multi-Decadal Annual Land Cover Dynamics and Forest Disturbance in the Brazilian Amazon Biome,2021,2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS,JournalArticle,1
+q1,s2-q1-loss-method,NA,Classification of Warm Temperate Vegetations and GIS-based Forest Management System,2021,,Review,1
+q1,s2-q1-loss-method,10.3390/land9090282,Exploring Forest Change Spatial Patterns in Papua New Guinea: A Pilot Study in the Bumbu River Basin,2020,Land,Review,13
+q1,s2-q1-loss-method,10.3390/rs18071038,"A Two-Step Framework for Mapping, Classification, and Area Estimation of Stand- and Non-Stand-Replacing Forest Disturbances",2026,Remote Sensing,JournalArticle,0
+q1,s2-q1-loss-method,NA,"Object-based forest cover change mapping using remote sensing in Nuristan Province, Afghanistan -- Poster Summary",2018,,Review,1
+q1,s2-q1-loss-method,10.14358/pers.25-00121r2,Thirty Years of the U.S. National Land Cover Database: Impacts and Future Direction,2025,Photogrammetric Engineering &amp; Remote Sensing,JournalArticle,9
+q1,s2-q1-loss-method,10.1080/01431161.2019.1584689,Detection and characterization of oil palm plantations through MODIS EVI time series,2019,International Journal of Remote Sensing,,28
+q1,s2-q1-loss-method,10.1016/J.RSE.2021.112357,Thematic Accuracy Assessment of the NLCD 2016 land cover for the conterminous United States.,2021,Remote Sensing of Environment,JournalArticle,134
+q1,s2-q1-loss-method,10.3390/rs8030220,"Analysis of Settlement Expansion and Urban Growth Modelling Using Geoinformation for Assessing Potential Impacts of Urbanization on Climate in Abuja City, Nigeria",2016,Remote Sensing,JournalArticle,104
+q1,s2-q1-loss-method,NA,CASE STUDY Spatiotemporal analysis of oil palm land clearing,NA,,,2
+q1,s2-q1-loss-method,10.1371/journal.pone.0043943,Land Cover Change in Colombia: Surprising Forest Recovery Trends between 2001 and 2010,2012,PLoS ONE,JournalArticle,257
+q1,s2-q1-loss-method,10.1117/1.JRS.9.096040,"Remote sensing change detection methods to track deforestation and growth in threatened rainforests in Madre de Dios, Peru",2015,,,13
+q1,s2-q1-loss-method,10.1016/j.rse.2022.113043,Timeliness in forest change monitoring: A new assessment framework demonstrated using Sentinel-1 and a continuous change detection algorithm,2022,Remote Sensing of Environment,,60
+q1,s2-q1-loss-method,10.1016/J.RSE.2014.02.015,Good practices for estimating area and assessing accuracy of land change,2014,,,2997
+q1,s2-q1-loss-method,10.3390/rs12152438,Accuracy Assessments of Local and Global Forest Change Data to Estimate Annual Disturbances in Temperate Forests,2020,Remote Sensing,JournalArticle,34
+q1,s2-q1-loss-method,10.3390/su12010274,Uncertainty Problems in Image Change Detection,2019,Sustainability,,9
+q1,s2-q1-loss-method,10.9734/ajraf/2019/v4i430066,Comparison of Logistic Regression and Geomod Approaches to Forest Change Modeling in the Period of 1988 – 2025,2019,Asian Journal of Research in Agriculture and Forestry,,1
+q1,s2-q1-loss-method,10.21776/ub.jtsl.2025.012.2.19,PEMODELAN PERUBAHAN LAHAN DAN TUTUPAN LAHAN BERBASIS MARKOV-CHAIN DI KABUPATEN GUNUNG KIDUL,2025,Jurnal Tanah dan Sumberdaya Lahan,JournalArticle,1
+q1,s2-q1-loss-method,10.3390/rs14092051,Improved Forest Canopy Closure Estimation Using Multispectral Satellite Imagery within Google Earth Engine,2022,Remote Sensing,JournalArticle,6
+q1,s2-q1-loss-method,10.1111/j.1467-8306.2007.00577.x,Accuracy Assessment for a Simulation Model of Amazonian Deforestation,2007,,,100
+q1,s2-q1-loss-method,10.1007/s10651-023-00571-w,An accuracy assessment of three forest cover databases in Colombia,2023,Environmental and Ecological Statistics,JournalArticle,10
+q1,s2-q1-loss-method,10.1007/s11806-009-0244-7,"Application of remote sensing and GIS to the study of land use/cover change and urbanization expansion in Basrah province, southern Iraq",2009,,,40
+q1,s2-q1-loss-method,10.1038/s41598-017-01582-x,Forest cover mapping in post-Soviet Central Asia using multi-resolution remote sensing imagery,2017,Scientific Reports,,3
+q1,s2-q1-loss-method,10.1016/J.RSE.2015.06.027,Optimizing sample size allocation to strata for estimating area and map accuracy,2015,,,33
+q1,s2-q1-loss-method,10.1016/J.RSE.2013.04.022,"Forest disturbances, forest recovery, and changes in forest types across the Carpathian ecoregion from 1985 to 2010 based on Landsat image composites",2014,,,319
+q1,s2-q1-loss-method,NA,Deforestation in Ireland 2000 – 2012.,2016,,,0
+q1,s2-q1-loss-method,10.1016/J.RSE.2012.10.031,Making better use of accuracy data in land change studies: Estimating accuracy and area and quantifying uncertainty using stratified estimation,2013,,,1003
+q1,s2-q1-loss-method,10.20517/cf.2026.09,A vulnerability-based approach for smallholder-led forest conservation,2026,Carbon Footprints,JournalArticle Review,0
+q1,s2-q1-loss-method,NA,MULTITEMPORAL FOREST CHANGE ANALYSIS,2000,,,0
+q1,s2-q1-loss-method,10.5194/ISPRS-ARCHIVES-XLI-B8-789-2016,URBAN LAND COVER/USE CHANGE DETECTION USING HIGH RESOLUTION SPOT 5 AND SPOT 6 IMAGES AND URBAN ATLAS NOMENCLATURE,2016,,,20
+q1,s2-q1-loss-method,10.1016/j.rse.2019.111492,Mitigating the effects of omission errors on area and area change estimates,2020,,,133
+q1,s2-q1-loss-method,NA,Comparing density analyses and carnivore ecology in Madagascar's southeastern rainforest,2010,,,8
+q1,s2-q1-loss-method,10.1109/IGARSS.2015.7326858,Land cover change analysis of the Yucatan Peninsula using landsat data from 1985 to 2010,2015,IEEE International Geoscience and Remote Sensing Symposium,JournalArticle,1
+q1,s2-q1-loss-method,10.3390/rs12101634,Monitoring Water-Related Ecosystems with Earth Observation Data in Support of Sustainable Development Goal (SDG) 6 Reporting,2020,Remote Sensing,JournalArticle,69
+q1,s2-q1-loss-method,10.61173/cwkdaw64,Urban Expansion Simulation and Prediction Based on Night-Time Light and Land Use and Land Cover Change Data - Taking Tokyo Metropolis as an Example,2025,"Science and Technology of Engineering, Chemistry and Environmental Protection",JournalArticle,0
+q1,s2-q1-loss-method,NA,Monitoring and Prediction of Land Use/Land Cover Change using the Integration of Markov Chain Model and Cellular Automation in the Southeastern Tertiary Hilly Area of Bangladesh,2015,,,47
+q1,s2-q1-loss-method,10.23953/CLOUD.IJARSG.416,"Predictive Land Use Change under Business-As-Usual and Afforestation Scenarios in the Vea Catchment, West Africa",2019,International Journal of Advanced Remote Sensing and GIS,,24
+q1,s2-q1-loss-method,NA,"Detection of deforestation and forest fragmentation in forest reserve Ulu Muda, Kedah by using : spot data imagery / Muhammad Hazim Hazairin",2018,,,0
+q1,s2-q1-loss-method,NA,Studying the causes of changes in forest and non-forest land using RS & GIS (Case study: conventional territory of Joojar village- Kermanshah-IRAN),2013,,,0
+q1,s2-q1-loss-method,10.3390/rs12081298,Continuous Detection of Small-Scale Changes in Scots Pine Dominated Stands Using Dense Sentinel-2 Time Series,2020,Remote Sensing,JournalArticle,34
+q1,s2-q1-loss-method,NA,Methods to explore the relationship between land change prediction and its variables through accuracy assessment,2009,,,0
+q1,s2-q1-loss-method,10.3390/rs3030601,Virtual Interpretation of Earth Web-Interface Tool (VIEW-IT) for Collecting Land-Use/Land-Cover Reference Data,2011,Remote Sensing,JournalArticle,99
+q1,s2-q1-loss-method,10.3390/RS11050477,Object-Based Classification of Forest Disturbance Types in the Conterminous United States,2019,Remote Sensing,JournalArticle,36
+q1,s2-q1-loss-method,NA,"EVALUATING SPATIAL PATTERN OF CHANGES TREND OF LANDUSE/LANDCOVER WITH USE OF TRANSFORMATION TECHNIQUES (CASE STUDY: DARESHAR CATCHMENT, ILAM PROVINCE)",2012,,,0
+q1,s2-q1-loss-method,10.1093/jof/103.6.299,Perspectives of Maine Forest Cover Change from Landsat Imagery and Forest Inventory Analysis (FIA),2005,Journal of Forests,JournalArticle,18
+q1,s2-q1-loss-method,NA,Comparison of change-detection techniques for monitoring tropical forest clearing and vegetation regrowth in a time series,2001,,,292
+q1,s2-q1-loss-method,NA,Winter wheat mapping by soft and hard land use/cover change detection,2014,,,2
+q1,s2-q1-loss-method,10.1016/J.RSE.2014.08.017,"Global, Landsat-based forest-cover change from 1990 to 2000",2014,,Review,225
+q1,s2-q1-loss-method,10.5194/ISPRSARCHIVES-XL-7-W3-315-2015,National Scale Monitoring Reporting and Verification of Deforestation and Forest Degradation in Guyana,2015,,,7
+q1,s2-q1-loss-method,NA,"Here, There, or Everywhere? An Accuracy Assessment and the Influence of Ecoregions in the Spatial Distribution of Errors in a Vegetation Land Cover Mapping Assessment of Victoria, Australia",2012,Geospatial Science Research Symposium,JournalArticle,0
+q1,s2-q1-loss-method,10.22146/IJG.16469,Accuracy and Spatial Pattern Assessment of Forest Cover Change Datasets in Central Kalimantan,2018,Indonesian Journal of Geography,,6
+q1,s2-q1-loss-method,10.33003/japes.2026.v2i1.142-153,"MONITORING DEFORESTATION AND LAND USE CHANGES IN CROSS RIVER NATIONAL PARK, NIGERIA",2026,FUDMA Journal of Animal Production and Environmental Science,JournalArticle,0
+q1,s2-q1-loss-method,10.1016/J.RSE.2008.06.016,Dynamics of national forests assessed using the Landsat record: Case studies in eastern United States,2009,,,183
+q1,s2-q1-loss-method,10.3390/f15050754,"Monitoring Forest Dynamics and Conducting Restoration Assessment Using Multi-Source Earth Observation Data in Northern Andes, Colombia",2024,Forests,JournalArticle,2
+q1,s2-q1-loss-method,10.5194/isprs-annals-xi-3-2026-723-2026,Monitoring Tropical Moist Forest Loss in Sierra Leone’s Protected Areas: Remote Sensing Insights from the Western Area Peninsula National Park,2026,"ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences",JournalArticle,0
+q1,s2-q1-loss-method,10.1016/J.RSE.2007.07.023,Use of a dark object concept and support vector machines to automate forest cover change analysis,2008,,,285
+q1,s2-q1-loss-method,10.20944/preprints202309.0338.v1,"Understanding the Interactions of Climate and Land Use Changes with Runoff Components in Spatial-Temporal Dimensions in the Upper Chi Basin, Thailand",2023,Water,JournalArticle,6
+q1,s2-q1-loss-method,10.3389/fclim.2020.576740,A Suite of Tools for Continuous Land Change Monitoring in Google Earth Engine,2020,Frontiers in Climate,,126
+q1,s2-q1-loss-method,10.1109/JSTARS.2013.2280711,Detecting Change Areas in Mexico Between 2005 and 2010 Using 250 m MODIS Images,2014,IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,JournalArticle,13
+q1,s2-q1-loss-method,10.18174/378336,"Global land cover map validation, comparison and integration for different user communities",2016,,Review,1
+q1,s2-q1-loss-method,10.1080/0143116032000160453,Use of metatruth image concept to assess forest change detection accuracy at pixel level,2004,,,1
+q1,s2-q1-loss-method,10.1080/17538947.2023.2224586,The future of global land change monitoring,2023,International Journal of Digital Earth,JournalArticle Review,23
+q1,s2-q1-loss-method,10.3390/rs17243975,Evaluating Global and National Datasets in an Ensemble Approach to Estimating Carbon Emissions as Part of SERVIR’s CArbon Pilot,2025,Remote Sensing,JournalArticle,0
+q1,s2-q1-loss-method,10.1109/JSTARS.2021.3058421,Improved Mapping of Long-Term Forest Disturbance and Recovery Dynamics in the Subtropical China Using All Available Landsat Time-Series Imagery on Google Earth Engine Platform,2021,IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,JournalArticle,45
+q1,s2-q1-loss-method,10.1080/15481603.2023.2181143,Thematic accuracy assessment of the NLCD 2019 land cover for the conterminous United States,2023,GIScience & Remote Sensing,JournalArticle Review,174
+q1,s2-q1-loss-method,10.1007/s13369-020-04884-x,Environmental Analysis of Land Use and Land Change of Najran City: GIS and Remote Sensing,2020,The Arabian journal for science and engineering,,24
+q1,s2-q1-loss-method,10.3390/rs15123186,Accuracy Assessment of Eleven Medium Resolution Global and Regional Land Cover Land Use Products: A Case Study over the Conterminous United States,2023,Remote Sensing,JournalArticle,35
+q1,s2-q1-loss-method,10.1080/15481603.2015.1137112,Land change attribution based on Landsat time series and integration of ancillary disturbance data in the Athabasca oil sands region of Canada,2016,,,22
+q1,s2-q1-loss-method,10.1080/13658816.2025.2469830,A call to interpret disagreement components during classification assessment,2025,International Journal of Geographical Information Science,JournalArticle Review,21
+q1,s2-q1-loss-method,10.1007/s10531-011-0123-z,Assessing impact of forest landscape dynamics on migratory corridors: a case study of two protected areas in Himalayan foothills,2011,Biodiversity and Conservation,,26
+q1,s2-q1-loss-method,10.4005/jjfs.105.166,Area Estimation and Accuracy Assessment for Forest Change Maps Derived from Satellite Data,2023,Journal of the Japanese Forestry Society,JournalArticle,1
+q1,s2-q1-loss-method,NA,"Monitoring 2009 Forest Disturbance Across the Conterminous United States, Based on Near-Real Time and Historical MODIS 250 Meter NDVI Products",2009,,,0
+q1,s2-q1-loss-method,10.1016/J.RSE.2018.11.018,Quantifying the trade-off between cost and precision in estimating area of forest loss and degradation using probability sampling in Guyana,2019,Remote Sensing of Environment,,20
+q1,s2-q1-loss-method,10.1016/J.JAG.2021.102386,Sub-annual tropical forest disturbance monitoring using harmonized Landsat and Sentinel-2 data,2021,International Journal of Applied Earth Observation and Geoinformation,JournalArticle,64
+q1,s2-q1-loss-method,NA,Accuracy Assessment and Uncertainty in Baseline Projections for Land-Use Change Forestry Projects,2004,,,3
+q1,s2-q1-loss-method,10.1088/1748-9326/aa6940,Latin American oil palm follows an unfamiliar route to avoid deforestation,2017,,,3
+q1,s2-q1-loss-method,10.1016/J.ECOLECON.2018.02.012,Forest Loss and Economic Inequality in the Solomon Islands: Using Small-Area Estimation to Link Environmental Change to Welfare Outcomes,2018,Ecological Economics,Review,29
+q1,s2-q1-loss-method,10.30638/EEMJ.2020.062,APPLICATION OF SENTINEL-2A DATA AND PIXEL-BASED ALGORITHMS FOR LAND COVER MAPPING IN ILAM-IRAN,2020,,,1
+q1,s2-q1-loss-method,10.23954/osj.v6i4.2825,Sentinel-1 data to support monitoring deforestation in tropical humid forests,2021,Open Science Journal,JournalArticle,4
+q1,s2-q1-loss-method,10.1016/j.envsoft.2016.04.017,A review of current calibration and validation practices in land-change modeling,2016,Environmental Modelling & Software,JournalArticle Review,208
+q1,s2-q1-loss-method,10.5194/egusphere-egu2020-4743,Forest change as a proxy for landslide occurrence - a Sentinel 2 based spatio-temporal landslide detection approach for two test sites,2020,,,0
+q1,s2-q1-loss-method,10.1007/s13157-016-0767-2,"Monitoring Mangrove Forest Changes from Multi-temporal Landsat Data in Can Gio Biosphere Reserve, Vietnam",2016,"Wetlands (Wilmington, N.C.)",,33
+q1,s2-q1-loss-method,10.1016/J.APGEOG.2015.07.008,Contemporary forest loss in Ireland; quantifying rare deforestation events in a fragmented forest landscape,2015,,,6
+q1,s2-q1-loss-method,10.1016/J.RSE.2016.10.040,High-resolution global maps of 21st-century annual forest loss: Independent accuracy assessment and application in a temperate forest region of Atlantic Canada,2017,,,122
+q1,s2-q1-loss-method,NA,"Monitoring Mangrove Forests Changes Using Remote Sensing and Geographic Information System (GIS) in Delta Tumpat, Kelantan.",2018,,,0
+q1,s2-q1-loss-method,10.64388/irev8i10-1713336,"Spatial Transformation and Land Cover Dynamics in a Peri-Urban Corridor: A 30-Year Geospatial Analysis of Religious Tourism Impact in Mowe-Ibafo, Nigeria",2025,Iconic research and engineering journals,JournalArticle,0
+q1,s2-q1-loss-method,10.1080/01431161.2021.1899334,The Three Indices Three Dimensions (3I3D) algorithm: a new method for forest disturbance mapping and area estimation based on optical remotely sensed imagery,2021,,,31
+q1,s2-q1-loss-method,10.53989/bu.ge.v8i1.1,Land use Land cover changes in Mandya taluk using GIS and remote sensing,2019,Geo eye,,0
+q1,s2-q1-loss-method,10.5194/ISPRS-ANNALS-IV-3-177-2018,"SPATIOTEMPORAL CHANGE DETECTION IN FOREST COVER DYNAMICS ALONG LANDSLIDE SUSCEPTIBLE REGION OF KARAKORAM HIGHWAY, PAKISTAN",2018,,,7
+q1,s2-q1-loss-method,10.15243/jdmlm.2025.124.8051,"Exploring land cover dynamics: open mining activities footprint in Central Bangka District, Indonesia",2025,Journal of Degraded and Mining Lands Management,JournalArticle,4
+q1,s2-q1-loss-method,10.19184/geosi.v11i1.60001,Trend Analysis of Climate Variability and Land-Use Dynamics in a Data-Scarce Region of Southwest Nigeria Using Remote Sensing and Meteorological Data,2026,Geosfera Indonesia,JournalArticle,0
+q1,s2-q1-loss-method,10.3390/rs15051471,Tropical Dry Forest Dynamics Explained by Topographic and Anthropogenic Factors: A Case Study in Mexico,2023,Remote Sensing,JournalArticle,2
+q1,s2-q1-loss-method,10.1007/s10661-020-08411-1,Land use and land cover change monitoring in Bandırma (Turkey) using remote sensing and geographic information systems,2020,Environmental Monitoring & Assessment,JournalArticle,36
+q1,s2-q1-loss-method,10.1088/2515-7620/ad937e,Creating near real-time alerts of illegal gold mining in the Peruvian Amazon using Synthetic Aperture Radar,2024,Environmental Research Communications,JournalArticle,8
+q1,s2-q1-loss-method,10.1016/j.jag.2012.10.007,Enhanced land use/cover classification of heterogeneous tropical landscapes using support vector machines and textural homogeneity,2013,International Journal of Applied Earth Observation and Geoinformation,JournalArticle,109
+q1,s2-q1-loss-method,10.1080/1747423X.2012.754962,Land use change in New England: a reversal of the forest transition,2014,,,66
+q1,s2-q1-loss-method,10.1007/s13157-016-0767-2,"Monitoring Mangrove Forest Changes from Multi-temporal Landsat Data in Can Gio Biosphere Reserve, Vietnam",2016,"Wetlands (Wilmington, N.C.)",,4
+q1,s2-q1-loss-method,10.1080/17538947.2024.2312222,Monitoring tropical forest change using tree canopy cover time series obtained from Sentinel-1 and Sentinel-2 data,2024,International Journal of Digital Earth,JournalArticle,12
+q1,s2-q1-loss-method,10.1177/194008291500800113,A Habitat Suitability Model for Capybara (Hydrochoerus Hydrochaeris) at Its Core Area in Argentina,2015,,JournalArticle,9
+q1,s2-q1-loss-method,10.1088/1755-1315/540/1/012028,The Prediction of Urban Growth Trends and Patterns using Spatio-temporal CA-MC Model in Seremban Basin,2020,IOP Conference Series: Earth and Environment,Conference,12
+q1,s2-q1-loss-method,10.4314/sajg.v12i.2.5,Investigating the efficiency and capabilities of UAVs and Convolutional Neural Networks in the field of remote sensing as a land classification tool,2023,South African Journal of Geomatics,JournalArticle,0
+q1,s2-q1-loss-method,10.1016/j.heliyon.2025.e41845,Monitoring land changes at an open mine site using remote sensing and multi-spectral indices,2025,Heliyon,JournalArticle,7
+q1,s2-q1-loss-method,10.4236/gep.2023.115022,Urbanization and Other Land Use Land Cover Change Assessment in the Greater Kumasi Area of Ghana,2023,Journal of Geoscience and Environment Protection,JournalArticle,17
+q1,s2-q1-loss-method,10.1109/ICACSIS.2017.8355019,"Forest change analysis using OBIA approach and supervised classification a case study: Kolaka District, South East Sulawesi",2017,International Conference on Advanced Computer Science and Information System,Conference,3
+q1,s2-q1-loss-method,10.1109/LAGIRS48042.2020.9165583,"Forest Disturbance Detection By Landsat-Based Ndvi Time Series For Ayuquila River Basin, Jalisco, Mexico",2020,2020 IEEE Latin American GRSS & ISPRS Remote Sensing Conference (LAGIRS),Conference,1
+q1,s2-q1-loss-method,NA,"CHANGES IN URBAN LANDSCAPE PATTERN , USING ALOS AVNIR-2 AND WORLDVIEW-2 IMAGERIES",2017,,,0
+q1,s2-q1-loss-method,10.1007/S12518-018-0226-2,"Local-scale accuracy assessment of vegetation cover change maps derived from Global Forest Change data, ClasLite, and supervised classifications: case study at part of Riau Province, Indonesia",2018,Applied Geomatics,,10
+q1,s2-q1-loss-method,10.1109/tgrs.2025.3647674,TinyForestCD: A Lightweight Approach for Enhanced Detection of Forest Changes in Sentinel-2 Imagery,2026,IEEE Transactions on Geoscience and Remote Sensing,JournalArticle Review,0
+q1,s2-q1-loss-method,10.3390/f16050788,Analysis of Forest Change Detection Induced by Hurricane Helene Using Remote Sensing Data,2025,Forests,JournalArticle,5
+q1,s2-q1-loss-method,10.1109/IGARSS53475.2024.10640678,Introducing SAR-Based Annual Index To Provide Robust Forest Loss Assessment In Tropical Regions With Semi-Permanent Cloud Cover,2024,IEEE International Geoscience and Remote Sensing Symposium,JournalArticle,0
+q1,s2-q1-loss-method,10.1080/01431161.2018.1452075,Land cover 2.0,2018,,Review,375
+q1,s2-q1-loss-method,10.3390/F5123169,"Evaluating an Automated Approach for Monitoring Forest Disturbances in the Pacific Northwest from Logging, Fire and Insect Outbreaks with Landsat Time Series Data",2014,,Review,18
+q1,s2-q1-loss-method,10.1007/s12524-022-01516-9,OpenLDM: Open-Source Land-Use and Land-Cover Dynamics Modeling Platform,2022,Journal of the Indian Society of Remote Sensing,,2
+q1,s2-q1-loss-method,10.1016/J.RSE.2009.08.017,An automated approach for reconstructing recent forest disturbance history using dense Landsat time series stacks,2010,,,919
+q1,s2-q1-loss-method,10.3390/land15020268,MuRaF-LULC: A Systematic Multivariate Random Forest Framework for Annual Land-Use and Land-Cover Mapping and Long-Term Change Detection,2026,Land,JournalArticle,1
+q1,s2-q1-loss-method,10.1016/J.RSE.2015.06.007,A 30-year (1984–2013) record of annual urban dynamics of Beijing City derived from Landsat data,2015,,,362
+q1,s2-q1-loss-method,10.3390/rs9111098,Circa 2010 Land Cover of Canada: Local Optimization Methodology and Product Development,2017,Remote Sensing,JournalArticle Review,108
+q1,s2-q1-loss-method,10.1016/J.RSE.2016.06.012,"Earth science data records of global forest cover and change: Assessment of accuracy in 1990, 2000, and 2005 epochs",2016,,,71
+q1,s2-q1-loss-method,10.3390/su162310670,"Analyzing Land Use/Land Cover Dynamics in Mountain Tourism Areas: A Case Study of the Core and Buffer Zones of Sagarmatha and Khaptad National Parks, Nepal",2024,Sustainability,JournalArticle,9
+q1,s2-q1-loss-method,10.1080/01431161.2020.1731001,Analysis of past and future multi-temporal land use and land cover changes in the semi-arid Upper-Mzingwane sub-catchment in the Matabeleland south province of Zimbabwe,2020,,,39
+q1,s2-q1-loss-method,10.3390/rs12091429,Mapping Natural Forest Remnants with Multi-Source and Multi-Temporal Remote Sensing Data for More Informed Management of Global Biodiversity Hotspots,2020,Remote Sensing,JournalArticle,17
+q1,s2-q1-loss-method,10.1080/01431160010014837,An estimate of forest cover extent and change in Jamaica using Landsat MSS data,2002,,,26
+q1,s2-q1-loss-method,NA,ASSESSING THE FOREST COVER CHANGES OF YANKARI GAME RESERVE USING REMOTE SENSING AND GIS TECHNIQUES,2018,,,0
+q1,s2-q1-loss-method,10.3390/RS10081184,An Evaluation of Forest Health Insect and Disease Survey Data and Satellite-Based Remote Sensing Forest Change Detection Methods: Case Studies in the United States,2018,Remote Sensing,JournalArticle Review,97
+q1,s2-q1-loss-method,10.1016/J.FORECO.2018.02.026,"F3: Simulating spatiotemporal forest change from field inventory, remote sensing, growth modeling, and management actions",2018,,,26
+q1,s2-q1-loss-method,10.30516/BILGESCI.486893,Mapping Urban Green Spaces Based on an Object-Oriented Approach,2018,Bilge International Journal of Science and Technology Research,,13
+q1,s2-q1-loss-method,NA,Potential Habitat and Spatial Distribution of Anoa (Bubalus spp.) in Lore Lindu National Park,2010,,Review,2
+q1,s2-q1-loss-method,NA,Monitoring Forest Change in Southeast Asia: Case Studies for USAID Lowering Emissions in Asia’s Forests,2015,,,10
+q1,s2-q1-loss-method,10.1080/17538941003610920,Towards long-multitemporal change detection using SVI differencing by integrated DWT–ISOCLUS: a model for forest temporal dynamics mapping,2011,International Journal of Digital Earth,JournalArticle,1
+q1,s2-q1-loss-method,10.7717/peerj.13573,"A spatiotemporal ensemble machine learning framework for generating land use/land cover time-series maps for Europe (2000–2019) based on LUCAS, CORINE and GLAD Landsat",2021,PeerJ,JournalArticle,40
+q1,s2-q1-loss-method,NA,"Reconstruction of a Tornado Disaster Employing Remote Sensing Techniques: A Case Study of the 1999 Moore, Oklahoma Tornado",2011,,,2
+q1,s2-q1-loss-method,10.1007/s12524-024-01813-5,"Changes in Benthic Habitat Under Climate Pressure in Western Papua, Indonesia: Remote Sensing-Based Approach",2024,Journal of the Indian Society of Remote Sensing,JournalArticle,2
+q1,s2-q1-loss-method,10.1016/J.RSE.2012.12.001,Accuracy assessment of NLCD 2006 land cover and impervious surface,2013,,,372
+q1,s2-q1-loss-method,10.1016/J.RSE.2019.111261,Quality control and assessment of interpreter consistency of annual land cover reference data in an operational national monitoring program,2020,Remote Sensing of Environment,Review,86
+q1,s2-q1-loss-method,10.1117/12.2566669,Exploring BFAST to detect forest changes in Portugal,2020,Remote Sensing,,4
+q1,s2-q1-loss-method,10.4172/2469-4134-C1-011,"Object-based forest cover change mapping using remote sensing in Nuristan Province, Afghanistan -- Poster Summary",2018,,Review,2
+q1,s2-q1-loss-method,NA,Potential of Semi-automatic Object-based Land Cover Classifications using Very High Resolution Satellite Images: Tetuan-city Comparison Case Study,2014,,,1
+q1,s2-q1-loss-method,10.1007/s10661-026-15131-5,Accuracy assessment of the Global Forest Change tree cover loss by visual interpretation and comparison with forestry logging records in Slovakia,2026,Environmental Monitoring & Assessment,JournalArticle,2
+q1,s2-q1-loss-method,NA,"A Simulation of Land Use / Cover Change for Urbanization on Chennai Metropolitan area, India",2014,,,0
+q3,s2-q3-loss-protection-place,10.3390/f11050539,"What is Threatening Forests in Protected Areas? A Global Assessment of Deforestation in Protected Areas, 2001–2018",2020,Forests,JournalArticle,94
+q3,s2-q3-loss-protection-place,NA,Conservation de l'ours noir dans une aire protégée: le parc national de la Mauricie,2009,,,0
+q3,s2-q3-loss-protection-place,10.3389/fevo.2021.635872,"Forecasting the Cumulative Effects of Multiple Stressors on Breeding Habitat for a Steeply Declining Aerial Insectivorous Songbird, the Olive-sided Flycatcher (Contopus cooperi)",2021,Frontiers in Ecology and Evolution,Review,8
+q3,s2-q3-loss-protection-place,10.1016/J.BIOCON.2011.07.023,Identifying indirect habitat loss and avoidance of human infrastructure by northern mountain woodland caribou,2011,,,148
+q3,s2-q3-loss-protection-place,10.2307/3872681,The Focus and Role of Biological Research in Giant Panda Conservation,1994,,Review,4
+q3,s2-q3-loss-protection-place,10.1016/J.FORECO.2006.04.031,"Trends in land cover change and isolation of protected areas at the interface of the southern boreal mixedwood and aspen parkland in Alberta, Canada",2006,,,54
+q3,s2-q3-loss-protection-place,10.1080/14888386.2013.794498,Biodiversity without borders,2013,,,1
+q3,s2-q3-loss-protection-place,10.1139/cjz-2021-0216,The coastal breeding habitat of Bank Swallows (Riparia riparia) in an Atlantic Canada National Park: assessing habitat use in relation to availability,2022,Canadian Journal of Zoology,Review,3
+q3,s2-q3-loss-protection-place,10.1002/JWMG.313,Habitat selection by grassland snakes at northern range limits: Implications for conservation†,2012,,,36
+q3,s2-q3-loss-protection-place,10.1016/J.ENVSCI.2019.07.002,"Vertebrate biodiversity on indigenous-managed lands in Australia, Brazil, and Canada equals that in protected areas",2019,Environmental Science and Policy,,292
+q3,s2-q3-loss-protection-place,10.1016/j.jenvman.2015.08.009,Salvage logging following fires can minimize boreal caribou habitat loss while maintaining forest quotas: An example of compensatory cumulative effects.,2015,Journal of Environmental Management,JournalArticle,5
+q3,s2-q3-loss-protection-place,10.1080/14888386.2008.9712907,Protecting marine biodiversity in Canada: Adaptation options in the face of climate change,2008,,,20
+q3,s2-q3-loss-protection-place,10.15406/bij.2018.02.00105,Consequences of climate change and variability in managing selous-niassa transfrontier conservation area,2018,Biodiversity International Journal,,3
+q3,s2-q3-loss-protection-place,NA,A New Trap Design for Catching Small Emydid and Kinosternid Turtles,2017,,Review,9
+q3,s2-q3-loss-protection-place,10.1111/icad.12107,Expanding horizons and widening participation in Insect Conservation and Diversity,2015,,Review,3
+q3,s2-q3-loss-protection-place,10.1101/321935,Biodiversity on Indigenous lands equals that in protected areas,2018,bioRxiv,,21
+q3,s2-q3-loss-protection-place,10.3389/fcosc.2023.1264460,Uniting hearts and lands: advancing conservation and restoration across the Yellowstone to Yukon region,2024,Frontiers in Conservation Science,JournalArticle,7
+q3,s2-q3-loss-protection-place,10.1007/s10980-025-02219-5,Influence of disturbance on the connectivity of riparian forest habitat for terrestrial vertebrates,2025,Landscape Ecology,JournalArticle,1
+q3,s2-q3-loss-protection-place,10.1890/02-5117,PATTERNS AND CAUSES OF SPECIES ENDANGERMENT IN CANADA,2004,,,129
+q3,s2-q3-loss-protection-place,NA,"Recent Publications of the Pacific Northwest Research Station, Third Quarter, 2007",2007,,Review,0
+q3,s2-q3-loss-protection-place,10.1002/MCF2.10024,"Spatial, Temporal, and Biological Characteristics of a Nearshore Coral Reef Fishery in the Northern Mariana Islands",2018,,,9
+q3,s2-q3-loss-protection-place,NA,SAVE ALL SPECIES – MOTHS LIGHT A WAY ? BY,2017,,Review,2
+q3,s2-q3-loss-protection-place,NA,Tracking Rare Native Vascular Plants in British Columbia,2001,,Review,0
+q3,s2-q3-loss-protection-place,10.1111/J.1461-0248.2004.00676.X,Habitat loss and the limits to endangered species recovery,2004,,,187
+q3,s2-q3-loss-protection-place,10.1002/ece3.7190,Close encounters of the fatal kind: Landscape features associated with central mountain caribou mortalities,2021,Ecology and Evolution,JournalArticle,19
+q3,s2-q3-loss-protection-place,10.1111/cobi.12943,Applying network theory to prioritize multispecies habitat networks that are robust to climate and land‐use change,2017,Conservation Biology,JournalArticle,199
+q3,s2-q3-loss-protection-place,10.1007/s00227-024-04530-2,The influence of small seaweed-mussel associations upon local-scale biodiversity at a Marine Protected Area in Atlantic Canada,2024,Marine Biology,JournalArticle Review,4
+q3,s2-q3-loss-protection-place,10.1016/J.BIOCON.2015.12.040,Beta diversity declines while native plant species richness triples over 35 years in a suburban protected area,2016,,Review,29
